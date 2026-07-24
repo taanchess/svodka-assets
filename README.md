@@ -19,7 +19,7 @@
 
 Оба парсера подключают ресурсы из двух внешних источников:
 
-**1. Репозиторий с ассетами** — [`taanchess/svodka-assets`](https://github.com/taanchess/svodka-assets) через jsDelivr CDN:
+**1. Ассеты в этом же репозитории** через jsDelivr CDN:
 - Иконки (SVG): `icon_Personnel`, `icon_Places`, `icon_Planes`, `icon_UAV`, `icon_MLRS`, `icon_Tanks`, `icon_ZRK`, `icon_Helis`, `icon_Arty`, `icon_Cars`, `icon_Missiles`, `icon_Boat`
 - Шрифт: `RS NEWS Sans Variable.woff2`
 - Фоновое изображение: `BG_1.png`
@@ -27,7 +27,7 @@
 
 **2. html2canvas** — библиотека для экспорта карточки в PNG, подключается с cdnjs.
 
-> При обновлении ассетов в `svodka-assets` парсеры подхватывают изменения автоматически через CDN (с задержкой кеширования jsDelivr ~24ч). Для немедленного обновления добавьте `@<commit-hash>` вместо `@main` в URL.
+> При обновлении ассетов в этом репозитории парсеры подхватывают изменения автоматически через CDN (с задержкой кеширования jsDelivr ~24ч). Для немедленного обновления добавьте `@<commit-hash>` вместо `@main` в URL.
 
 ---
 
@@ -185,12 +185,25 @@
 ## Структура репозитория
 
 ```
-svodka-parsers/
+svodka-assets/
 ├── README.md
 ├── weekly/
 │   └── tilda_parser.html     # Парсер недельной сводки
-└── daily/
-    └── daily_parser.html     # Парсер ежедневной сводки
+├── daily/
+│   └── daily_parser.html     # Парсер ежедневной сводки
+├── BG_1.png                  # Фоновое изображение карточки
+├── Logo.svg                  # Лого РИА Новости
+├── RS NEWS Sans Variable.woff2
+├── icon_Personnel.svg
+├── icon_Places.svg
+├── icon_Planes.svg
+├── icon_UAV.svg
+├── icon_MLRS.svg
+├── icon_Tanks.svg
+├── icon_ZRK.svg
+├── icon_Helis.svg
+├── icon_Arty.svg
+├── icon_Cars.svg
+├── icon_Missiles.svg
+└── icon_Boat.svg
 ```
-
-Ассеты (иконки, шрифт, фон) хранятся в отдельном репозитории [`taanchess/svodka-assets`](https://github.com/taanchess/svodka-assets).
